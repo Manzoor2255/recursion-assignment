@@ -1,6 +1,8 @@
 def list_sum(arr):
+    # Base case
     if len(arr) == 0:
         return 0
+    # Recursive case
     return arr[0] + list_sum(arr[1:])
 
 

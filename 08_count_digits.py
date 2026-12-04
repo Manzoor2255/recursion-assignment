@@ -1,8 +1,10 @@
 def count_digits(n):
     if n < 0:
         n = -n
+    # Base case
     if n < 10:
         return 1
+    # Recursive case
     return 1 + count_digits(n // 10)
 
 

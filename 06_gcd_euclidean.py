@@ -4,8 +4,10 @@ def gcd(a, b):
         return None
     if a == 0 and b == 0:
         print("GCD of 0 and 0 is undefined.")
+    # Base case
     if b == 0:
         return a
+    # Recursive case
     return gcd(b, a % b)
 
 

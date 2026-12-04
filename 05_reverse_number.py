@@ -2,8 +2,10 @@ def reverse_number(n, rev=0):
     if n < 0:
         print("Please enter a non-negative integer.")
         return None
+    # Base case
     if n == 0:
         return rev
+    # Recursive case
     return reverse_number(n // 10, rev * 10 + (n % 10))
 
 

@@ -2,8 +2,10 @@ def power(a, b):
     if a == 0 and b < 0:
         print("0 cannot be raised to a negative power.")
         return None
+    # Base case
     if b == 0:
         return 1
+    # Recursive case
     if b < 0:
         return 1 / power(a, -b)
     return a * power(a, b - 1)
